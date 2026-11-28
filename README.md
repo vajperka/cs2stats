@@ -127,3 +127,5 @@ PNG share card, history records, rank glow, collapsible ELO/map panels, hover po
 
 ## V79
 Redesigned dynamic 1600×900 PNG share card; no API changes.
+
+V80: recovery of adjacent match ELO observations and profile fallback. Inferred changes are not official match results.

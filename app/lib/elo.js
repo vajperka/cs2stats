@@ -1,3 +1,4 @@
+import {recoverMatchChanges} from './recover-elo.mjs';
 import {neon} from '@neondatabase/serverless';
 export const db=()=>neon(process.env.DATABASE_URL||process.env.POSTGRES_URL);
 export async function init(sql){
@@ -16,7 +17,16 @@ export async function observe(p,history){
  // Gaps establish a fresh baseline, never invent per-match deltas. Same-match changes are not attributed.
  await sql`INSERT INTO frag_players(player_id,nickname,elo,latest_match) VALUES(${id},${p.nickname},${elo},${latest}) ON CONFLICT(player_id) DO UPDATE SET nickname=excluded.nickname,elo=excluded.elo,latest_match=excluded.latest_match,updated_at=now() WHERE frag_players.latest_match<>excluded.latest_match AND frag_players.latest_match<>${previous}`;
  await sql`INSERT INTO frag_elo_history(player_id,match_id,elo) SELECT player_id,latest_match,elo FROM frag_players WHERE player_id=${id} AND latest_match=${latest} ON CONFLICT DO NOTHING`;
+ await recoverStored(id,history,sql);
  const changes=await sql`SELECT match_id,delta FROM frag_match_elo WHERE player_id=${id}`;
  const points=await sql`SELECT match_id,elo,observed_at FROM frag_elo_history WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 100`;
  return {changes:Object.fromEntries(changes.map(r=>[r.match_id,r.delta])),points:points.reverse()};
+}
+
+export async function recoverStored(id,history,sql=db()){
+ await init(sql);
+ const samples=await sql`SELECT observed_at,elo,latest_match FROM frag_elo_samples WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 500`.catch(e=>{if(e.code==='42P01')return [];throw e});
+ const pairs=recoverMatchChanges(history.items||[],samples);
+ for(const x of pairs){await sql`INSERT INTO frag_match_elo(player_id,match_id,delta) VALUES(${id},${x.match_id},${x.delta}) ON CONFLICT DO NOTHING`;await sql`INSERT INTO frag_elo_history(player_id,match_id,elo,observed_at) VALUES(${id},${x.match_id},${x.elo},${x.observed_at}) ON CONFLICT(player_id,match_id) DO UPDATE SET elo=excluded.elo WHERE frag_elo_history.elo=${x.elo-x.delta}`;}
+ return pairs;
 }
