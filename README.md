@@ -149,3 +149,6 @@ Redesigned in-profile comparison; removed footer service status link.
 
 ## V88
 Removed the inner search input focus outline; retained the outer accessible focus indicator.
+
+## V92
+SteamID lookup and Steam profile URL support. Custom /id/ links require STEAM_API_KEY (or STEAM_WEB_API_KEY). Numeric links do not.
