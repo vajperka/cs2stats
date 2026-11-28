@@ -140,3 +140,6 @@ Visual-only update: hero particles and pointer glow, profile/rank entrance, navi
 Removed duplicate Performance Lab tab; retained Analytics under Výkon na mapách and removed redundant dashboard on that tab.
 
 V85: FACEIT autocomplete, parallel profile enrichment reads, reused cache schema initialization.
+
+## V86
+Comparison removed from global navigation and embedded in player profile. Existing /compare URL retained for old links. Second player selected through V85 autocomplete; current profile reused without refetching.
