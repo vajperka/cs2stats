@@ -416,3 +416,7 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 
 /* V100: league administration player selector */
 .leagueadmin select{color:#eee;background:#19171c;border:1px solid #633138;border-radius:8px;padding:10px;min-width:160px;font:inherit;max-width:100%;}
+
+/* V103: keep table cells in table layout; color only the inner value. */
+.league .leaguetable td{display:table-cell;vertical-align:middle}
+.league .leaguetable .leagueDelta{display:inline-block;padding:5px 8px;border-radius:5px;font-size:inherit;font-weight:700;white-space:nowrap}
