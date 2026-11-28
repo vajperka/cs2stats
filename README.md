@@ -152,3 +152,6 @@ Removed the inner search input focus outline; retained the outer accessible focu
 
 ## V92
 SteamID lookup and Steam profile URL support. Custom /id/ links require STEAM_API_KEY (or STEAM_WEB_API_KEY). Numeric links do not.
+
+## V93
+Live Match Scout: official FACEIT player and recent match stats, existing ELO prediction, map form and partial data handling. No WOK requests.
