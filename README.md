@@ -143,3 +143,6 @@ V85: FACEIT autocomplete, parallel profile enrichment reads, reused cache schema
 
 ## V86
 Comparison removed from global navigation and embedded in player profile. Existing /compare URL retained for old links. Second player selected through V85 autocomplete; current profile reused without refetching.
+
+## V87
+Redesigned in-profile comparison; removed footer service status link.
