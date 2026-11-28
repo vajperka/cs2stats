@@ -135,3 +135,6 @@ Favicon from existing brand logo; Open Graph and Twitter cards; player-specific 
 
 ## V82 Premium polish
 Visual-only update: hero particles and pointer glow, profile/rank entrance, navigation progress accent, session intro, share export toast, global footer and 404. Reduced-motion support. No API or database changes.
+
+## V84
+Removed duplicate Performance Lab tab; retained Analytics under Výkon na mapách and removed redundant dashboard on that tab.
