@@ -124,3 +124,6 @@ FACEIT history first, WOK fallback, stored exact ELO. Initial import up to five 
 
 ## V78
 PNG share card, history records, rank glow, collapsible ELO/map panels, hover polish. No API changes.
+
+## V79
+Redesigned dynamic 1600×900 PNG share card; no API changes.
