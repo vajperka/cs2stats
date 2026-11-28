@@ -403,3 +403,13 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 @keyframes map96-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@keyframes map96-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media(max-width:800px){.map96 .map96-columns{display:none}.map96 .map96-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 10px 12px}.map96 .map96-name{grid-column:1/-1;margin:0 -10px;padding-left:35%}.map96 .map96-win{grid-column:1/-1}.map96 .map96-pill{padding:5px;gap:4px}.map96 .map96-brand{margin-right:0}.map96 .map96-head{padding:18px 14px}.map96 .map96-table{padding:10px}}
 @media(prefers-reduced-motion:reduce){.map96 .map96-row,.map96 .map96-track i{animation:none;transition:none}.map96 .map96-row:hover{transform:none}.map96 .map96-name .map-art img{transition:none}}
+
+/* V98: animated next-level progress, scoped to the rank strip. */
+.rankprogress39-bar{position:relative;isolation:isolate}
+.rankprogress39-bar i{position:relative;overflow:hidden;animation:rank98-fill 1.1s cubic-bezier(.16,1,.3,1) both;transition:width .65s ease;transform-origin:left;box-shadow:0 0 9px var(--progress-color)}
+.rankprogress39-bar i::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff80 50%,transparent 65%);transform:translateX(-100%);animation:rank98-sweep 3.4s ease-in-out infinite}
+.rankprogress39-bar i::after{content:"";position:absolute;right:0;top:0;bottom:0;width: min(22px,100%);border-radius:inherit;background:linear-gradient(90deg,transparent,#fff8dc);box-shadow:0 0 8px var(--progress-color);animation:rank98-tip 1.8s ease-in-out infinite alternate}
+@keyframes rank98-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes rank98-sweep{0%,15%{transform:translateX(-100%)}65%,100%{transform:translateX(100%)}}
+@keyframes rank98-tip{from{opacity:.45}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.rankprogress39-bar i,.rankprogress39-bar i::before,.rankprogress39-bar i::after{animation:none;transition:none}.rankprogress39-bar i::before{display:none}}
