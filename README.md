@@ -146,3 +146,6 @@ Comparison removed from global navigation and embedded in player profile. Existi
 
 ## V87
 Redesigned in-profile comparison; removed footer service status link.
+
+## V88
+Removed the inner search input focus outline; retained the outer accessible focus indicator.
