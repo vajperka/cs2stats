@@ -138,3 +138,5 @@ Visual-only update: hero particles and pointer glow, profile/rank entrance, navi
 
 ## V84
 Removed duplicate Performance Lab tab; retained Analytics under Výkon na mapách and removed redundant dashboard on that tab.
+
+V85: FACEIT autocomplete, parallel profile enrichment reads, reused cache schema initialization.
