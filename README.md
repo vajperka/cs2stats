@@ -129,3 +129,6 @@ PNG share card, history records, rank glow, collapsible ELO/map panels, hover po
 Redesigned dynamic 1600×900 PNG share card; no API changes.
 
 V80: recovery of adjacent match ELO observations and profile fallback. Inferred changes are not official match results.
+
+## V81
+Favicon from existing brand logo; Open Graph and Twitter cards; player-specific metadata with five-minute FACEIT cache and generic branded image. No changes to ELO collection.
