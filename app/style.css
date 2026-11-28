@@ -370,3 +370,7 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 /* V88: use a single focus ring on the search container, not the input. */
 .search85 .search input:focus,.search85 .search input:focus-visible{outline:none;box-shadow:none;border:0}
 .search85 .search:focus-within{border-color:#ff4756;box-shadow:0 0 0 3px #ff475620,0 0 30px #ff263420}
+
+/* V90: permanently expanded panels, compact ELO chart */
+.elo-panel90 .elo-interactive svg{width:100%;height:auto;aspect-ratio:700/112}
+.records78 h4{color:#c9c9d1;font-size:12px;font-weight:700;margin:0;padding:6px 0}
