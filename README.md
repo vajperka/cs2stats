@@ -121,3 +121,6 @@ Cloudflare Worker je v `worker/`. V terminálu v této složce spusť `npx wrang
 
 ## V76
 FACEIT history first, WOK fallback, stored exact ELO. Initial import up to five pages; subsequent refresh latest page every ten minutes. Diagnostic: /api/faceit-history-test?id=PLAYER_ID. HTTP 403 means direct access unavailable; existing collection remains unchanged.
+
+## V78
+PNG share card, history records, rank glow, collapsible ELO/map panels, hover polish. No API changes.
