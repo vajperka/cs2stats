@@ -413,3 +413,6 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 @keyframes rank98-sweep{0%,15%{transform:translateX(-100%)}65%,100%{transform:translateX(100%)}}
 @keyframes rank98-tip{from{opacity:.45}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.rankprogress39-bar i,.rankprogress39-bar i::before,.rankprogress39-bar i::after{animation:none;transition:none}.rankprogress39-bar i::before{display:none}}
+
+/* V100: league administration player selector */
+.leagueadmin select{color:#eee;background:#19171c;border:1px solid #633138;border-radius:8px;padding:10px;min-width:160px;font:inherit;max-width:100%;}

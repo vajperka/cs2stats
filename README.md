@@ -155,3 +155,6 @@ SteamID lookup and Steam profile URL support. Custom /id/ links require STEAM_AP
 
 ## V93
 Live Match Scout: official FACEIT player and recent match stats, existing ELO prediction, map form and partial data handling. No WOK requests.
+
+## V100
+League administrator can remove a member and their league-only results using LEAGUE_ADMIN_CODE. Public player data is untouched.
