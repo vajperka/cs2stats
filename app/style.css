@@ -360,3 +360,5 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 @media(prefers-reduced-motion:reduce){.premium-hero-fx i,.premium-intro,.premium-route{display:none}.profilehero,.profilehero .rankbadge,.rankcurrent .rankbadge,.premium-toast,.premium-404-content{animation:none!important}.premium-hero-fx{background:none}}
 @media(pointer:coarse){.premium-hero-fx{background:none}}
 @media(max-width:600px){.premium-footer{align-items:flex-start;flex-direction:column;gap:16px}.premium-toast{bottom:12px;right:12px;max-width:calc(100vw - 24px)}}
+
+.live83{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0;padding:10px 14px;border:1px solid #ffffff18;border-radius:8px;background:#141419;color:#e5e5e8;font-size:12px}.live83 strong{letter-spacing:.08em}.live83 small{color:#a5a5ae}.live83-dot{width:8px;height:8px;border-radius:50%;background:#777}.live83-dot.on{background:#4ade80;box-shadow:0 0 9px #4ade8066}.live83-message{flex:1;color:#a5a5ae}.live83 button{background:#222228;border:1px solid #ffffff20;color:inherit;border-radius:5px;padding:6px 10px;cursor:pointer}.live83 button:disabled{opacity:.5;cursor:default}
