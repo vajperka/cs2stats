@@ -132,3 +132,6 @@ V80: recovery of adjacent match ELO observations and profile fallback. Inferred 
 
 ## V81
 Favicon from existing brand logo; Open Graph and Twitter cards; player-specific metadata with five-minute FACEIT cache and generic branded image. No changes to ELO collection.
+
+## V82 Premium polish
+Visual-only update: hero particles and pointer glow, profile/rank entrance, navigation progress accent, session intro, share export toast, global footer and 404. Reduced-motion support. No API or database changes.
