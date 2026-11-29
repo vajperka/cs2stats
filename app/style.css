@@ -454,3 +454,12 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 .matchV108 .teamPerformance110 .tp111Heading:after{content:"";position:absolute;bottom:-1px;left:0;width:44px;height:1px;background:#e75c65;box-shadow:0 0 8px #e75c6544}
 .tp111Icon{display:grid;place-items:center;width:30px;height:30px;flex:0 0 30px;color:#f1767c;background:#e75c6510;border:1px solid #e75c652b;border-radius:6px}.tp111Icon svg{width:18px;height:18px}
 .matchV108 .teamPerformance110 .tp111Heading h3{margin:0;color:#f2f3f5;font-size:17px;font-weight:700;line-height:1.25;letter-spacing:-.25px;text-transform:none;text-align:left}
+
+/* V112: static, frameless map photography in Match Center */
+.matchV108 .matchScore{grid-template-columns:minmax(0,1fr) minmax(160px,280px) minmax(0,1fr)}
+.matchV108 .matchScore .matchMap{min-width:0;background:none;border:0;box-shadow:none;padding:0;gap:8px}
+.matchV108 .matchMap .map-art{display:block;width:100%;height:auto;aspect-ratio:16/9;flex:none;margin:0;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;animation:none;transform:none;transition:none}
+.matchV108 .matchMap .map-art::before{content:none}
+.matchV108 .matchMap .map-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;animation:none;transform:none!important;transition:none!important}
+@media(max-width:900px){.matchV108 .matchScore{grid-template-columns:minmax(0,1fr) minmax(90px,150px) minmax(0,1fr)}.matchV108 .matchScore .matchMap{gap:5px}}
+@media(max-width:480px){.matchV108 .matchScore{grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr)}}
