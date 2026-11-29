@@ -1,0 +1,4 @@
+import {numeric} from './match-format.mjs';
+export const metrics=[['Celkové killy','Kills','sum',0],['Průměrné ADR','ADR','avg',1],['Průměrné K/D','K/D Ratio','avg',2],['Průměrné K/R','K/R Ratio','avg',2],['Průměrné HS','Headshots %','avg',1,'%'],['Celkové MVP','MVPs','sum',0]];
+export function teamMetric(team,key,mode){const players=team?.players||[];const values=players.map(p=>numeric(p.player_stats?.[key]));if(!values.length||values.some(v=>v===null||v<0))return null;const sum=values.reduce((a,b)=>a+b,0);return mode==='avg'?sum/values.length:sum;}
+export function topFragger(teams){const players=teams.flatMap(t=>t.players||[]);if(!players.length||players.some(p=>numeric(p.player_stats?.Kills)===null))return [];const max=Math.max(...players.map(p=>numeric(p.player_stats.Kills)));return players.filter(p=>numeric(p.player_stats.Kills)===max);}
