@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[117,"Profile Layout",[["ui","FACEIT level a ELO vedle jména hráče, akční tlačítka v pravém sloupci s responzivním rozložením."]]],
 [116,"Cinematic Player Card",[["ui","Nový design exportované PNG karty."],["fix","Načítání skutečného avatara přes serverový endpoint."]]],
 [115, "Profil a Match Center – finální detaily", [["ui", "Sjednocená profilová tlačítka s barevnými akcenty a SVG ikonami."], ["fix", "Odstraněn prázdný prostor pod hráči v obou týmových tabulkách."]]],
 [114, "Match Center – odsazení ELO", [["ui", "Přidána mezera mezi sloupcem změny ELO a pravým okrajem obou týmových tabulek."]]],
