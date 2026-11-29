@@ -474,3 +474,7 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 @keyframes tp113Enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@keyframes tp113Sweep{to{transform:translateX(120%)}}@keyframes tp113Glow{0%,100%{text-shadow:0 0 8px currentColor}50%{text-shadow:0 0 16px currentColor}}
 @media(max-width:900px){.matchV108 .matchScore{grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr)}.matchV108 .matchMap .map-art{width:85px;height:45px;border-radius:6px}.matchV108 .matchMap .map-art img{border-radius:6px}}
 @media(prefers-reduced-motion:reduce){.matchV108 .tp110Metric,.matchV108 .tp110Track i,.matchV108 .tp110Track i:after,.matchV108 .tp110Values .lead,.matchV108 .tp110Leader{animation:none}.matchV108 .tp110Track i:after{display:none}.matchV108 .matchLink,.matchV108 .faceit113Arrow{transition:none}.matchV108 .matchLink:hover,.matchV108 .matchLink:hover .faceit113Arrow{transform:none}}
+
+/* V114: breathing room after the final ELO column in both scoreboards. */
+.matchDetail.matchV108 .scoreTeam table th:last-child,
+.matchDetail.matchV108 .scoreTeam table td:last-child{padding-right:12px}
