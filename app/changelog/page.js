@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[113, "Match Center – vizuální detaily", [["ui", "Moderní tlačítko FACEIT, animace porovnání týmů a kompaktní zaoblené fotografie map bez podkladu."]]],
 [112, "Match Center – fotografie map", [["ui", "Větší statické fotografie všech map bez podkladového boxu a animací."]]],
 [111, "Team Performance – záhlaví", [["ui", "Kompaktní záhlaví porovnání týmů s ikonou a bez vnitřního černého boxu."]]],
 [110, "Team Performance", [["new", "Porovnání týmů ze skutečných statistik zápasu místo prázdného průběhu kol."], ["ui", "Animované ukazatele výkonu a nejlepší střelec v Match Centeru."]]],
