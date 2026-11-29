@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[107, "Kapacita collectoru", [["new", "Až 50 hráčů za cyklus; zachován časový limit a interval pěti minut."]]],
 [105, "Aktualizace changelogu", [["fix", "Doplnění historie verzí V76–V104 a aktualizace čísla vydání."]]],
 [104, "ELO v detailu zápasu", [["fix", "Načítání uloženého ELO a změn za zápas; odstranění sloupců Rating a KAST."]]],
 [103, "Friends League – poslední zápas", [["new", "Samostatný sloupec změny ELO za poslední zápas a oprava zarovnání."]]],

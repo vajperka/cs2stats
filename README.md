@@ -161,3 +161,6 @@ League administrator can remove a member and their league-only results using LEA
 
 ## V104
 Match Center: ELO from stored match-specific records, Rating and KAST columns removed. Missing values remain unknown.
+
+## V107
+Collector: výběr až 50 hráčů za cyklus, zachován časový rozpočet 40 sekund a stávající plán Cloudflare.
