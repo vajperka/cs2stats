@@ -8,6 +8,7 @@ function mergeScoreboard(data, summary, id) {
  data.mvpPlayerId=payload.cs2.mvpPlayerId??payload.cs2.mvp_player_id??null;
  for(const team of data.rounds[0].teams||[]) for(const p of team.players||[]) {
   const source=players.get(p.player_id); const s=source?.stats;
+  if(source){p.match_elo=source.elo;p.match_elo_delta=source.eloDelta??source.elo_delta;}
   const rating=s?.faceitRating??s?.faceit_rating;
   if(typeof rating!=='number'||!Number.isFinite(rating)||rating<0) continue;
   const target=p.player_stats={...p.player_stats};

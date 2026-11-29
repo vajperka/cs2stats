@@ -158,3 +158,6 @@ Live Match Scout: official FACEIT player and recent match stats, existing ELO pr
 
 ## V100
 League administrator can remove a member and their league-only results using LEAGUE_ADMIN_CODE. Public player data is untouched.
+
+## V104
+Match Center: ELO from stored match-specific records, Rating and KAST columns removed. Missing values remain unknown.
