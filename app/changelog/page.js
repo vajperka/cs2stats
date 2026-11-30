@@ -1,6 +1,8 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[120,"Friends League – oprava pozadí",[["fix","Obnovena karta Celková změna; odstraněno pouze barevné pozadí hodnoty ELO."]]],
+[119,"Friends League Polish",[["ui","Dočasně odstraněna karta Celková změna (obnovena ve V120)."]]],
 [118,"Admin Profile Polish",[["ui","Odstraněn překrývající nápis ADMIN EDITION z profilového panelu."]]],
 [117,"Profile Layout",[["ui","FACEIT level a ELO vedle jména hráče, akční tlačítka v pravém sloupci s responzivním rozložením."]]],
 [116,"Cinematic Player Card",[["ui","Nový design exportované PNG karty."],["fix","Načítání skutečného avatara přes serverový endpoint."]]],

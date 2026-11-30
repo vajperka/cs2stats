@@ -504,3 +504,6 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 .profilehero .profileActions115 .share78{width:100%}
 @media(max-width:1100px){.profilehero{flex-wrap:wrap}.profilehero .profileActions115{flex:1 0 100%;min-width:0;grid-template-columns:repeat(3,minmax(0,1fr));margin:4px 0 0}.profilehero .profileActions115 .profileAction115{justify-content:center}.profilehero .profileActions115 .actionEnd115{margin-left:2px}}
 @media(max-width:600px){.profilehero .rank{flex:1 1 100%;max-width:100%}.profilehero .profileActions115{grid-template-columns:1fr}.profilehero .profileActions115 .profileAction115{justify-content:flex-start}.profilehero .profileActions115 .actionEnd115{margin-left:auto}}
+
+/* V120: Total league ELO change uses plain colored text. */
+.leaguestats .league-total-change strong { background: none; padding: 0; border-radius: 0; }
