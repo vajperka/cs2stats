@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[121,"Identity & Prestige",[["new","Player Identity, Match of the Week, achievementy, vývoj levelu a Nemesis."],["new","Hall of Fame se stupni vítězů přímo ve Friends League."],["ui","ELO pulse, série výher, dynamické pozadí, golden match a skrytá interakce."]]],
 [120,"Friends League – oprava pozadí",[["fix","Obnovena karta Celková změna; odstraněno pouze barevné pozadí hodnoty ELO."]]],
 [119,"Friends League Polish",[["ui","Dočasně odstraněna karta Celková změna (obnovena ve V120)."]]],
 [118,"Admin Profile Polish",[["ui","Odstraněn překrývající nápis ADMIN EDITION z profilového panelu."]]],
