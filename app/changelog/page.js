@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[141,"Notification Center",[["new","Centrum oznámení s historií zápasů, ELO a postupu na vyšší level, lokálním uložením a vypnutím zvuku."],["ui","Odstraněno barevné pozadí změny ELO na pódiu Friends League."]]],
 [139,"Klidný Auto Refresh",[["fix","Přepnutí záložky již nespouští mimořádnou aktualizaci profilu. Zachován interval 90 sekund a ruční aktualizace."]]],
 [138,"Minimalistický loading",[["ui","Nový čistý loading profilu s minimální dobou zobrazení 3 sekundy."],["fix","Automatická aktualizace profilu zůstává bez načítací obrazovky."]]],
 [137,"Cinematic loading a rychlý profil",[["ui","Nový animovaný loading s červeno-černým pozadím."],["fix","Základní profil se zobrazí před dokončením databázové synchronizace."]]],
