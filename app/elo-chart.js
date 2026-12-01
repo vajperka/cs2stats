@@ -7,7 +7,7 @@ export default function EloChart({points}){
  const coords=points.map((p,i)=>({...p,x:12+i/Math.max(1,points.length-1)*676,y:104-(p.elo-low)/(high-low)*94}));
  const path=coords.map(p=>`${p.x},${p.y}`).join(' '),selected=coords[active];
  const color=p=>p.change==null||p.change===0?'#a4a4ae':p.change>0?'#43df91':'#ff515c';
- const change=p=>p.change==null?'Změna není dostupná':`${p.change>0?'+':''}${p.change} ELO${p.observed?' od předchozího snímku':''}`;
+ const change=p=>p.change==null?'Ověřuje se…':`${p.change>0?'+':''}${p.change} ELO${p.observed?' od předchozího snímku':''}`;
  return <div className="elo-interactive" onMouseLeave={()=>setActive(null)} onKeyDown={e=>{if(e.key==='Escape')setActive(null)}}>
  <svg viewBox="0 0 700 112" width="100%" aria-label="Vývoj ELO" role="group">
  <defs><linearGradient id={fillId} x2="0" y2="1"><stop stopColor="#ff303b" stopOpacity=".5"/><stop offset="1" stopColor="#ff303b" stopOpacity="0"/></linearGradient></defs>
