@@ -1,7 +1,6 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
-[135,"Nové rozložení profilu",[["ui","Celoplošný profil, ELO karty, přehledný analytický grid a historie zápasů přes celou šířku; všechny původní sekce zachovány."]]],
 [134,"Oznámení aktualizace ELO",[["ui","Aktualizace ELO používá stejné zvukové vyskakovací oznámení jako nový zápas; souběžné změny se zobrazí společně."]]],
 [133,"Oznámení nového zápasu",[["ui","Vyskakovací oznámení s animací, zvukovým cinknutím a automatickým zavřením po 6 sekundách."]]],
 [132,"Auto Refresh – Lucide ikona",[["ui","Ikony synchronizace v panelu Auto Refresh nahrazeny SVG Lucide Refresh CW; animace a funkce zachovány."]]],
