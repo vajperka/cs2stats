@@ -12,8 +12,8 @@ export function recoverMatchChanges(items,samples){
   const after=Number(changed[0].elo),delta=after-before;
   if(block.slice(block.indexOf(changed[0])).some(s=>Number(s.elo)!==after))continue;
   const result=String(items[i].stats?.Result??'');if((result!=='1'&&result!=='0')||(result==='1'&&delta<=0)||(result==='0'&&delta>=0))continue;
-  // Require a close observation window; avoid attributing long gaps or unrelated adjustments.
-  if(Date.parse(changed[0].observed_at)-Date.parse(ordered[first-1].observed_at)>30*60000)continue;
+  // Allow delayed polling, but only across adjacent match IDs and a bounded observation window.
+  if(Date.parse(changed[0].observed_at)-Date.parse(ordered[first-1].observed_at)>120*60000)continue;
   out.push({match_id:match,elo:after,delta,observed_at:changed[0].observed_at});
  }
  return out;

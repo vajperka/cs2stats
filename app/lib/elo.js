@@ -17,6 +17,8 @@ export async function observe(p,history){
  // Gaps establish a fresh baseline, never invent per-match deltas. Same-match changes are not attributed.
  await sql`INSERT INTO frag_players(player_id,nickname,elo,latest_match) VALUES(${id},${p.nickname},${elo},${latest}) ON CONFLICT(player_id) DO UPDATE SET nickname=excluded.nickname,elo=excluded.elo,latest_match=excluded.latest_match,updated_at=now() WHERE frag_players.latest_match<>excluded.latest_match AND frag_players.latest_match<>${previous}`;
  await sql`INSERT INTO frag_elo_history(player_id,match_id,elo) SELECT player_id,latest_match,elo FROM frag_players WHERE player_id=${id} AND latest_match=${latest} ON CONFLICT DO NOTHING`;
+ // Retry unfinished webhook captures on every observation, even after webhook timeout.
+ await sql`UPDATE frag_match_capture SET after_elo=${elo},finished_at=now() WHERE player_id=${id} AND match_id=${latest} AND previous_match=${previous} AND after_elo IS NULL AND before_elo<>${elo} AND created_at>now()-interval '6 hours'`.catch(e=>{if(e.code!=='42P01')throw e});
  await recoverStored(id,history,sql);
  const changes=await sql`SELECT match_id,delta FROM frag_match_elo WHERE player_id=${id}`;
  const points=await sql`SELECT match_id,elo,observed_at FROM frag_elo_history WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 100`;
@@ -25,7 +27,7 @@ export async function observe(p,history){
 
 export async function recoverStored(id,history,sql=db()){
  await init(sql);
- const samples=await sql`SELECT observed_at,elo,latest_match FROM frag_elo_samples WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 500`.catch(e=>{if(e.code==='42P01')return [];throw e});
+ const samples=await sql`SELECT observed_at,elo,latest_match FROM frag_elo_samples WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 5000`.catch(e=>{if(e.code==='42P01')return [];throw e});
  const pairs=recoverMatchChanges(history.items||[],samples);
  for(const x of pairs){await sql`INSERT INTO frag_match_elo(player_id,match_id,delta) VALUES(${id},${x.match_id},${x.delta}) ON CONFLICT DO NOTHING`;await sql`INSERT INTO frag_elo_history(player_id,match_id,elo,observed_at) VALUES(${id},${x.match_id},${x.elo},${x.observed_at}) ON CONFLICT(player_id,match_id) DO UPDATE SET elo=excluded.elo WHERE frag_elo_history.elo=${x.elo-x.delta}`;}
  return pairs;

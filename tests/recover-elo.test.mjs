@@ -4,5 +4,7 @@ assert.equal(recover(rows,[s('a',1678,0),s('b',1708,5)])[0].delta,30);
 assert.equal(recover(rows,[s('a',1678,0),s('b',1678,5),s('b',1708,10)])[0].elo,1708);
 assert.equal(recover(rows,[s('a',1678,0),s('b',1708,5),s('b',1710,10)]).length,0);
 assert.equal(recover(rows,[s('a',1678,0),s('c',1690,5),s('b',1708,10)]).length,0);
-assert.equal(recover(rows,[s('a',1678,0),s('b',1708,60)]).length,0);
+assert.equal(recover(rows,[s('a',1678,0),s('b',1708,121)]).length,0);
 console.log('5 recovery tests passed');
+
+assert.equal(recover(rows,[s('a',1678,0),s('b',1708,60)])[0].delta,30);
