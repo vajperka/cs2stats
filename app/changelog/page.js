@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[132,"Auto Refresh – Lucide ikona",[["ui","Ikony synchronizace v panelu Auto Refresh nahrazeny SVG Lucide Refresh CW; animace a funkce zachovány."]]],
 [131,"Auto Refresh – nový design",[["ui","Nový neonový panel automatické aktualizace s odpočtem 90 sekund, stavem a animovaným ukazatelem."],["ui","Responzivní ovládání aktualizace profilu a zápasů."]]],
 [130,"FRAG Data Engine – priorita vlastních dat",[["fix","Vlastní nenulové změny ELO mají přednost před WOK v profilu i detailu zápasu; WOK doplňuje chybějící údaje."],["fix","Obnova vlastních dat funguje i bez WOK klíče."]]],
 [129,"Ověřování a obnova ELO",[["fix","Podezřelé nulové změny se znovu ověřují a doplňují z vlastního collectoru nebo WOK."],["ui","Neověřené změny ELO zobrazují Ověřuje se…"]]],
