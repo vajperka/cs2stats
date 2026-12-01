@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[146,"Maintenance & Season Trophy",[["new","Režim údržby v administraci a sezónní trofej vedle jména."],["ui","Animace skutečné změny ELO a zvýraznění nového zápasu."]]],
 [145,"Access Denied",[["ui","Samostatná obrazovka zamítnutého přístupu s návratem na web a opakováním Discord přihlášení."],["fix","Rozlišení nepovoleného účtu od chyby OAuth; nepovolený účet nezíská relaci."]]],
 [144,"Discord Admin Login",[["ui","Nové celoobrazovkové přihlášení do administrace s neonovým rámečkem a Discord tlačítkem."],["fix","Administrace povoluje pouze schválené Discord účty."]]],
 [143,"Admin Dashboard",[["ui","Nový dashboard administrace s navigací, grafem a správou hráčů a sezón."],["new","Přehled zobrazení profilů a ostatních stránek."]]],
