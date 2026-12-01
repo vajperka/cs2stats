@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[138,"Minimalistický loading",[["ui","Nový čistý loading profilu s minimální dobou zobrazení 3 sekundy."],["fix","Automatická aktualizace profilu zůstává bez načítací obrazovky."]]],
 [137,"Cinematic loading a rychlý profil",[["ui","Nový animovaný loading s červeno-černým pozadím."],["fix","Základní profil se zobrazí před dokončením databázové synchronizace."]]],
 [136,"Synchronizace grafu ELO",[["fix","Graf používá stejné změny ELO jako historie zápasů a upřednostňuje zápasové záznamy před snímky collectoru."],["fix","Neověřené změny se zobrazují jako Ověřuje se…; duplicitní snímky jsou odstraněny."]]],
 [134,"Oznámení aktualizace ELO",[["ui","Aktualizace ELO používá stejné zvukové vyskakovací oznámení jako nový zápas; souběžné změny se zobrazí společně."]]],
