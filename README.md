@@ -164,3 +164,6 @@ Match Center: ELO from stored match-specific records, Rating and KAST columns re
 
 ## V107
 Collector: výběr až 50 hráčů za cyklus, zachován časový rozpočet 40 sekund a stávající plán Cloudflare.
+
+## V142 – Administrace
+V produkčním prostředí nastav ADMIN_BASE_URL na veřejný HTTPS origin, ADMIN_SESSION_SECRET na náhodný tajný řetězec alespoň 32 znaků (např. openssl rand -hex 32). V Discord Developer Portal vytvoř OAuth aplikaci, nastav redirect URI https://cs2stats-cz.vercel.app/api/admin/callback, vyplň DISCORD_CLIENT_ID a DISCORD_CLIENT_SECRET a ADMIN_DISCORD_IDS (číselné ID povolených účtů oddělené čárkou). Pro FACEIT je nutná samostatná OAuth aplikace, FACEIT_CLIENT_ID, FACEIT_CLIENT_SECRET a ADMIN_FACEIT_IDS (ověřené OAuth subject ID). FACEIT OAuth integrace vyžaduje ověření proti skutečné aplikaci poskytovatele; běžný Data API klíč nestačí. Staré kódy ligy již neautorizují změny. Administrace /admin, veřejný GET ligy zachován. Návštěvnost se sbírá od nasazení, unikátní prohlížeče podle náhodného lokálního ID, nikoliv skutečné osoby; bez IP. Veřejný sběr může být ovlivněn blokováním nebo umělými požadavky. Zkontroluj požadavky na souhlas a ochranu soukromí před produkčním sběrem.

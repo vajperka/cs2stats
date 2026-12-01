@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[142,"Administrace",[["new","Administrace s OAuth, návštěvností a správou Friends League."],["fix","Veřejná liga bez ovládacích prvků; změny chráněny serverovou relací."]]],
 [141,"Notification Center",[["new","Centrum oznámení s historií zápasů, ELO a postupu na vyšší level, lokálním uložením a vypnutím zvuku."],["ui","Odstraněno barevné pozadí změny ELO na pódiu Friends League."]]],
 [139,"Klidný Auto Refresh",[["fix","Přepnutí záložky již nespouští mimořádnou aktualizaci profilu. Zachován interval 90 sekund a ruční aktualizace."]]],
 [138,"Minimalistický loading",[["ui","Nový čistý loading profilu s minimální dobou zobrazení 3 sekundy."],["fix","Automatická aktualizace profilu zůstává bez načítací obrazovky."]]],

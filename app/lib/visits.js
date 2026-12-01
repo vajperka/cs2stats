@@ -1,0 +1,1 @@
+export async function setupVisits(sql){await sql`CREATE TABLE IF NOT EXISTS frag_visits(day date NOT NULL,path text NOT NULL,visitor uuid NOT NULL,views integer NOT NULL DEFAULT 1,PRIMARY KEY(day,path,visitor))`}

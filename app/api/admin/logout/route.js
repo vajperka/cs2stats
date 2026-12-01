@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server';import {origin} from '../../../lib/admin-auth';export async function POST(req){if(req.headers.get('origin')!==origin())return NextResponse.json({error:'Forbidden'},{status:403});const r=NextResponse.json({ok:true});r.cookies.delete('frag_admin');return r}
