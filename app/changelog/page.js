@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[149,"Hall of Fame",[["ui","Nový banner Síně slávy, statistiky, filtr sezón a zlatá karta posledního šampiona."],["fix","Šampioni se načítají z permanentního archivu trofejí."]]],
 [148,"Automatic Season Trophy",[["new","Collector automaticky archivuje vítěze ukončených sezón každých 5 minut i bez návštěvníků."],["fix","Chyba archivace nezastaví sběr ELO; další kontrola ji zopakuje."]]],
 [147,"League Champion Tooltip",[["ui","Zlatá SVG trofej s odleskem a detailním tooltipem vyhraných sezón."]]],
 [146,"Maintenance & Season Trophy",[["new","Režim údržby v administraci a sezónní trofej vedle jména."],["ui","Animace skutečné změny ELO a zvýraznění nového zápasu."]]],
