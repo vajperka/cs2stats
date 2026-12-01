@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[130,"FRAG Data Engine – priorita vlastních dat",[["fix","Vlastní nenulové změny ELO mají přednost před WOK v profilu i detailu zápasu; WOK doplňuje chybějící údaje."],["fix","Obnova vlastních dat funguje i bez WOK klíče."]]],
 [129,"Ověřování a obnova ELO",[["fix","Podezřelé nulové změny se znovu ověřují a doplňují z vlastního collectoru nebo WOK."],["ui","Neověřené změny ELO zobrazují Ověřuje se…"]]],
 [128,"FRAG Data Engine – obnova ELO",[["fix","Collector upřednostňuje vlastní sběr před WOK, opakuje nedokončené webhook záznamy a prohledává delší historii pozorování."]]],
 [127,"Oprava synchronizace ELO",[["fix","Collector doplňuje neúplné ELO z WOK, opakuje neúplnou synchronizaci po 10 minutách a zachovává ověřené hodnoty FACEIT."]]],
