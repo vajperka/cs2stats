@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[126,"Zjednodušení profilu",[["ui","Kompletně odstraněno pět sekcí Prestige z profilu: Player Identity, zápas týdne, achievementy, vývoj levelu a Nemesis. Ostatní efekty a Friends League zachovány."]]],
 [125,"Prestige – čistší záhlaví",[["ui","Odstraněny číslované anglické popisky pěti sekcí a horní lišta Player Identity; funkce zachovány."]]],
 [124,"Player Identity – Neon Polish",[["ui","Transparentní záhlaví, samostatný štítek zápasů a neonové statistické karty podle návrhu."]]],
 [123,"Friends League – rozložení Síně slávy",[["ui","Síň slávy vedle sezónního ocenění, na mobilu pod sebou."]]],
