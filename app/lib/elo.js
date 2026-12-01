@@ -29,6 +29,6 @@ export async function recoverStored(id,history,sql=db()){
  await init(sql);
  const samples=await sql`SELECT observed_at,elo,latest_match FROM frag_elo_samples WHERE player_id=${id} ORDER BY observed_at DESC LIMIT 5000`.catch(e=>{if(e.code==='42P01')return [];throw e});
  const pairs=recoverMatchChanges(history.items||[],samples);
- for(const x of pairs){await sql`INSERT INTO frag_match_elo(player_id,match_id,delta) VALUES(${id},${x.match_id},${x.delta}) ON CONFLICT DO NOTHING`;await sql`INSERT INTO frag_elo_history(player_id,match_id,elo,observed_at) VALUES(${id},${x.match_id},${x.elo},${x.observed_at}) ON CONFLICT(player_id,match_id) DO UPDATE SET elo=excluded.elo WHERE frag_elo_history.elo=${x.elo-x.delta}`;}
+ for(const x of pairs){await sql`INSERT INTO frag_match_elo(player_id,match_id,delta) VALUES(${id},${x.match_id},${x.delta}) ON CONFLICT(player_id,match_id) DO UPDATE SET delta=excluded.delta WHERE frag_match_elo.delta=0`;await sql`INSERT INTO frag_elo_history(player_id,match_id,elo,observed_at) VALUES(${id},${x.match_id},${x.elo},${x.observed_at}) ON CONFLICT(player_id,match_id) DO UPDATE SET elo=excluded.elo WHERE frag_elo_history.elo=${x.elo-x.delta}`;}
  return pairs;
 }

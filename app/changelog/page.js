@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[129,"Ověřování a obnova ELO",[["fix","Podezřelé nulové změny se znovu ověřují a doplňují z vlastního collectoru nebo WOK."],["ui","Neověřené změny ELO zobrazují Ověřuje se…"]]],
 [128,"FRAG Data Engine – obnova ELO",[["fix","Collector upřednostňuje vlastní sběr před WOK, opakuje nedokončené webhook záznamy a prohledává delší historii pozorování."]]],
 [127,"Oprava synchronizace ELO",[["fix","Collector doplňuje neúplné ELO z WOK, opakuje neúplnou synchronizaci po 10 minutách a zachovává ověřené hodnoty FACEIT."]]],
 [126,"Zjednodušení profilu",[["ui","Kompletně odstraněno pět sekcí Prestige z profilu: Player Identity, zápas týdne, achievementy, vývoj levelu a Nemesis. Ostatní efekty a Friends League zachovány."]]],
