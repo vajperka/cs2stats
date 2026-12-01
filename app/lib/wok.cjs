@@ -15,5 +15,5 @@ async function enrich(id,history){
  }
  return {matched:merge(history,items),items:items.filter(x=>x?.match_id).map(x=>({match_id:x.match_id,elo:numeric(x.elo)>0?numeric(x.elo):null,delta:numeric(x.elo_delta??x.eloDelta),date:null})),message};
 }
-function reconcile(history){for(const m of history){if(!m.detail)continue;const d=m.detail;if(numeric(d.elo)<=0)d.elo=null;if(numeric(d.delta)===0)d.delta=null;}}
+function reconcile(history){for(const m of history){if(!m.detail)continue;const d=m.detail;if(numeric(d.elo)<=0)d.elo=null;}}
 module.exports={enrich,merge,reconcile};
