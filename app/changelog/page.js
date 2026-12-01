@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[124,"Player Identity – Neon Polish",[["ui","Transparentní záhlaví, samostatný štítek zápasů a neonové statistické karty podle návrhu."]]],
 [123,"Friends League – rozložení Síně slávy",[["ui","Síň slávy vedle sezónního ocenění, na mobilu pod sebou."]]],
 [122,"Cinematic Player Identity",[["ui","Filmová karta herní identity s neonovými statistikami a zlatým odemčením FRAG LEGEND."]]],
 [121,"Identity & Prestige",[["new","Player Identity, Match of the Week, achievementy, vývoj levelu a Nemesis."],["new","Hall of Fame se stupni vítězů přímo ve Friends League."],["ui","ELO pulse, série výher, dynamické pozadí, golden match a skrytá interakce."]]],
