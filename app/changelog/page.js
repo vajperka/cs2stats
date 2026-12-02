@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[151,"Hall of Fame Layout Fix",[["fix","Opravené překrývání hlavičky Síně slávy, odsazení a mobilní filtr."],["ui","Nový kompaktní prázdný stav se zlatou SVG trofejí."]]],
 [150,"Friends League Redesign",[["ui","Nový široký dashboard ligy, banner, pódium, žebříček, odpočet a kompaktní Síň slávy."],["fix","Responzivní rozložení bez fiktivních statistik a odměn."]]],
 [149,"Hall of Fame",[["ui","Nový banner Síně slávy, statistiky, filtr sezón a zlatá karta posledního šampiona."],["fix","Šampioni se načítají z permanentního archivu trofejí."]]],
 [148,"Automatic Season Trophy",[["new","Collector automaticky archivuje vítěze ukončených sezón každých 5 minut i bez návštěvníků."],["fix","Chyba archivace nezastaví sběr ELO; další kontrola ji zopakuje."]]],
