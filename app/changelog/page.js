@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[161,"Friends League Notifications",[["fix","Automatická oznámení změn FACEIT levelu pouze pro členy Friends League; sledování i při aktualizaci ligy."]]],
 [160,"FACEIT Notification Redesign",[["ui","Nové horizontální karty změn levelu, neonové efekty, počítadla kategorií a kompaktní záhlaví oznámení."]]],
 [159,"Build Fix",[["fix","Opraven neplatný JSX po odstranění vyskakovacího oznámení změny FACEIT levelu."]]],
 [158,"FACEIT v oznámeních",[["new","Změny levelu se ukládají do globálních oznámení v Neon databázi."],["ui","Odstraněno vyskakovací oznámení; nové zelené a červené karty pod zvonečkem."]]],
