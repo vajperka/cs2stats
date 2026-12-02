@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[155,"Announcements Redesign",[["ui","Kompaktní centrum oznámení s kategoriemi, neonovými akcenty a grafickými podklady." ]]],
 [154,"Global Announcements",[["new","Globální oznámení uložená v Neon databázi, správa v administraci, plánování, připínání a banner."],["ui","Nový panel zvonečku s lokálním stavem přečtení místo osobní historie zápasů."]]],
 [153,"Podium ELO Fix",[["fix","Sjednocena velikost kladného a záporného ELO na pódiu; základ V149."]]],
 [149,"Hall of Fame",[["ui","Nový banner Síně slávy, statistiky, filtr sezón a zlatá karta posledního šampiona."],["fix","Šampioni se načítají z permanentního archivu trofejí."]]],
