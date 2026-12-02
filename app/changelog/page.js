@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[164,"League & Milestones Update",[["new","Animace změn pořadí, odkazy z oznámení, milníky ELO a administrace pravidel rekordů a testovacích náhledů."]]],
 [163,"ELO Badge Fix",[["ui","Kladné ELO v tabulce Friends League má zelené pozadí a stejné rozměry jako záporné ELO."]]],
 [162,"League Event Feed",[["new","ELO a kill rekordy, série výher/proher, členové, lídr a sezónní oznámení Friends League."]]],
 [161,"Friends League Notifications",[["fix","Automatická oznámení změn FACEIT levelu pouze pro členy Friends League; sledování i při aktualizaci ligy."]]],

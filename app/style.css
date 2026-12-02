@@ -589,3 +589,4 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 
 /* V163: match positive ELO badge to the negative badge in Friends League. */
 .league .leaguetable .leagueDelta.gain{background:#163c21;}
+.move164{display:inline-block;margin-left:5px;font-size:10px;font-weight:800;animation:move164 .65s ease-out}.move164.gain{color:#65e77b}.move164.loss{color:#ff6464}@keyframes move164{from{transform:translateY(7px);opacity:0}to{transform:translateY(0);opacity:1}}.event164-link{display:inline-block;color:#ff747c;font-size:11px;margin:4px 0}.records78{scroll-margin-top:100px}@media(prefers-reduced-motion:reduce){.move164{animation:none}}
