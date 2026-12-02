@@ -6,7 +6,7 @@ import LeagueExtra from '../league-extra';
 import HallOfFame from '../hall-of-fame';
 const fmt=n=>Number(n).toLocaleString('cs-CZ');
 const signed=n=>`${Number(n)>0?'+':''}${fmt(n)}`;
-const tone=n=>n>0?'gain':n<0?'loss':'neutral';
+const tone=n=>n>0?'league152-gain':n<0?'league152-loss':'league152-neutral';
 const date=d=>d?new Date(d).toLocaleDateString('cs-CZ',{timeZone:'UTC'}):'—';
 const profile=p=>'/profile/'+encodeURIComponent(p.nickname);
 function Heading({icon,children}){return <h2 className="l150heading"><span aria-hidden="true">{icon}</span>{children}</h2>}
