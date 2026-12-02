@@ -586,3 +586,6 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 .ga155-item[data-event] .ga155-symbol,.ga155-item[data-event] .ga155-meta>span{color:var(--event-color,#e4b74e)}
 .ga155-item[data-event=winning]{--event-color:#ff963e}.ga155-item[data-event=losing]{--event-color:#f05260}.ga155-item[data-event=member]{--event-color:#60baff}.ga155-item[data-event=kills]{--event-color:#bb83ff}.ga155-item[data-event=season-start]{--event-color:#61dbad}
 .ga155-item[data-event] .ga155-art{background-image:url('/announcements/season.svg');opacity:.17;background-size:95px}.ga155-item[data-event=kills] .ga155-art,.ga155-item[data-event=member] .ga155-art{background-image:url('/announcements/event.svg')}.ga155-item[data-event=winning] .ga155-art,.ga155-item[data-event=losing] .ga155-art{background-image:url('/announcements/operator.webp');background-size:cover}
+
+/* V163: match positive ELO badge to the negative badge in Friends League. */
+.league .leaguetable .leagueDelta.gain{background:#163c21;}
