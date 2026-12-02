@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[162,"League Event Feed",[["new","ELO a kill rekordy, série výher/proher, členové, lídr a sezónní oznámení Friends League."]]],
 [161,"Friends League Notifications",[["fix","Automatická oznámení změn FACEIT levelu pouze pro členy Friends League; sledování i při aktualizaci ligy."]]],
 [160,"FACEIT Notification Redesign",[["ui","Nové horizontální karty změn levelu, neonové efekty, počítadla kategorií a kompaktní záhlaví oznámení."]]],
 [159,"Build Fix",[["fix","Opraven neplatný JSX po odstranění vyskakovacího oznámení změny FACEIT levelu."]]],
