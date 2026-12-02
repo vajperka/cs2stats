@@ -1,6 +1,8 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[158,"FACEIT v oznámeních",[["new","Změny levelu se ukládají do globálních oznámení v Neon databázi."],["ui","Odstraněno vyskakovací oznámení; nové zelené a červené karty pod zvonečkem."]]],
+[157,"FACEIT Level Effects",[["ui","Animované zelené a červené oznámení při změně FACEIT levelu s původním a novým rankem."],["fix","Detekce postupu i poklesu bez oznámení při první návštěvě."]]],
 [156,"Announcements Without Banner",[["ui","Odstraněn globální banner nad stránkou i jeho nastavení v administraci. Oznámení zůstávají pod zvonečkem."]]],
 [155,"Announcements Redesign",[["ui","Kompaktní centrum oznámení s kategoriemi, neonovými akcenty a grafickými podklady." ]]],
 [154,"Global Announcements",[["new","Globální oznámení uložená v Neon databázi, správa v administraci, plánování, připínání a banner."],["ui","Nový panel zvonečku s lokálním stavem přečtení místo osobní historie zápasů."]]],
