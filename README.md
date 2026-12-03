@@ -170,3 +170,6 @@ V produkčním prostředí nastav ADMIN_BASE_URL na veřejný HTTPS origin, ADMI
 
 ## V173 – Profile Badges
 Profil zobrazuje nejvýše pět skutečně uložených ocenění a archivovaných sezónních trofejí podle vzácnosti. Tooltip funguje při najetí, fokusu a dotyku; +N otevře vitrínu. Používá stávající API bez změny databázového schématu. Demo profil odznaky nezobrazuje.
+
+## V184 – Season Countdown Placement
+Odpočet další sezóny je přímo pod souhrnnými statistikami Friends League, před pódiem a žebříčkem.

@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[184,"Season Countdown Placement",[["ui","Odpočet další sezóny přesunut přímo pod souhrnné statistiky Friends League."]]],
 [183,"Scheduled Season Editor",[["new","Úprava názvu, začátku a konce naplánovaných sezón s potvrzením a kontrolou překryvů."]]],
 [182,"Admin Layout Fix",[["fix","Opravené hlavičky správy sezón a vyznamenání, samostatné rozložení formuláře vzhledu sezóny a responzivní formuláře."]]],
 [181,"Neutral ELO Badge",[["ui","Nulová změna ELO v sezónním žebříčku má bílé pozadí a tmavý text; chybějící údaje zůstávají bez zvýraznění."]]],
