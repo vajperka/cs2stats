@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {profileBadges} from '../app/lib/profile-badges.mjs';
+test('only earned awards and podiums, rarity first',()=>{const d={id:'a',title:'A',rarity:'rare',metric:'kills',threshold:40};const result=profileBadges({definitions:[d,{id:'b',title:'B'}],earned:[{award_id:'a',definition:d}]},{podiums:[{season:'s1',position:1,name:'S1'},{season:'s2',position:4}]});assert.deepEqual(result.map(x=>x.id),['season:s1','award:a']);assert.match(result[1].detail,/40/)});
+test('missing data yields no invented badges',()=>assert.deepEqual(profileBadges(null,null),[]));
