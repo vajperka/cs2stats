@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[174,"Admin Overhaul",[["new","Samostatná kategorie vyznamenání v oznámeních včetně historie."],["ui","Redesign administrace, animace, potvrzovací dialogy a stavové toast zprávy."]]],
 [173,"Profile Badges",[["new","Získaná vyznamenání vedle přezdívky, pět nejvzácnějších a odkaz na vitrínu."],["ui","Kovové SVG emblémy a animované tooltipy s datem získání a podmínkou."]]],
 [172,"Prestige Evolution",[["new","Trvalá vyznamenání, vlastní pravidla, oznámení, sezónní odpočet a rámečky."],["ui","Animace vitríny a tooltipy."]]],
 [171,"Achievement Showcase",[["new","Záložka Vitrína, sezónní stupně vítězů, vyznamenání z dostupných statistik a filtry." ]]],
