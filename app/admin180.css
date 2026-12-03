@@ -1,0 +1,30 @@
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle){min-width:0;background:linear-gradient(145deg,#19171d,#101116 65%);border:1px solid #383039;border-radius:16px;padding:24px;box-shadow:0 12px 35px #0004;animation:admin180-in .32s ease both}
+.admin180 .admin180-heading{border-bottom:1px solid #ffffff15;padding:0 0 18px;margin:0 0 20px;position:relative}
+.admin180 .admin180-heading:after{content:'';position:absolute;bottom:-1px;left:0;width:68px;height:2px;background:#ff4357;box-shadow:0 0 12px #ff435788}
+.admin180 .admin180-heading small{font-size:10px;letter-spacing:.16em;color:#ff7786;font-weight:800}
+.admin180 .admin180-heading h2{font-size:clamp(20px,2vw,27px);line-height:1.2;margin:8px 0;color:#f5f2f5;border:0;padding:0}
+.admin180 .admin180-heading p,.admin180 .admin180-block p{color:#aaa5b0;font-size:13px;margin:6px 0 12px}
+.admin180 .admin180-block{background:#0e0f14;border:1px solid #ffffff14;border-radius:12px;padding:18px;margin:14px 0;min-width:0}
+.admin180 .admin180-block h3{font-size:16px;color:#f3eef3;margin:0 0 14px;letter-spacing:.01em}
+.admin180 .admin180-season .a143-season{padding:22px;border:1px solid #9a773c77;border-radius:12px;background:radial-gradient(ellipse at top right,#70501c40,transparent 65%),#151318;margin:0 0 18px}
+.admin180 .admin180-season .a143-season small{color:#eac67e;letter-spacing:.09em;font-weight:700}
+.admin180 .admin180-season .a143-season h3{font-size:25px;margin:10px 0}
+.admin180 .admin180-danger{border-color:#a92d4366;background:linear-gradient(110deg,#3b142133,#141015)}
+.admin180 .admin180-upcoming{padding:12px;border-left:3px solid #e8b65b;background:#ffffff06;border-radius:4px}
+.admin180 .admin180-seasonstyle{margin:0;align-self:start}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) label{display:grid;gap:7px;color:#c5bec9;font-size:12px;font-weight:650;margin:10px 0;min-width:0}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) label:has(input[type=checkbox]){display:flex;align-items:center;gap:10px;padding:10px;background:#ffffff05;border-radius:8px}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) input[type=checkbox]{width:17px;height:17px;accent-color:#f43d54;flex:none;margin:0}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) :is(input:not([type=checkbox]),select){width:100%;min-width:0;box-sizing:border-box;background:#090b10;color:#f5f2f5;border:1px solid #3b3541;border-radius:8px;padding:11px;transition:border-color .2s,box-shadow .2s}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) :is(input,select,button):focus-visible{outline:2px solid #ff6477;outline-offset:3px}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) button:not(:disabled){transition:transform .18s,filter .18s,box-shadow .18s}
+.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle) button:not(:disabled):hover{filter:brightness(1.15);transform:translateY(-1px);box-shadow:0 5px 16px #f43d5422}
+.admin180 .admin180-library{margin:20px 0 0;padding:0;background:none;border:0;box-shadow:none}
+.admin180 .admin180-awardgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:20px 0}
+.admin180 .admin180-award{--rarity:#a1a1aa;display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0;margin:0;padding:16px;border:1px solid #ffffff18;border-top:2px solid var(--rarity);background:linear-gradient(150deg,#ffffff06,#101116);border-radius:11px;transition:transform .2s,border-color .2s}
+.admin180 .admin180-award[data-rarity=rare]{--rarity:#38bdf8}.admin180 .admin180-award[data-rarity=epic]{--rarity:#c084fc}.admin180 .admin180-award[data-rarity=legendary]{--rarity:#ffc44c}
+.admin180 .admin180-award.selected{border-color:var(--rarity);box-shadow:0 0 16px #ffffff12}.admin180 .admin180-award small{color:var(--rarity);text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:800}.admin180 .admin180-award strong{font-size:17px;overflow-wrap:anywhere}.admin180 .admin180-award p{font-size:12px;color:#b9b3bf;overflow-wrap:anywhere;margin:0 0 8px}.admin180 .admin180-award button{margin-top:auto;width:100%}
+.admin180 .admin180-editor form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}.admin180 .admin180-editor form label:nth-child(-n+2){grid-column:1/-1}.admin180 .admin180-editor{scroll-margin:20px}
+@keyframes admin180-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle){padding:14px}.admin180 .admin180-block{padding:12px}.admin180 .admin180-editor form{grid-template-columns:1fr}.admin180 .admin180-season form{display:grid;grid-template-columns:1fr}.admin180 .admin180-preview{overflow-wrap:anywhere}.admin180 .admin180-heading h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle),.admin180 .admin180-award,.admin180 .admin180-block button{animation:none;transition:none}}
