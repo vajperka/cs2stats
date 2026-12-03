@@ -1,6 +1,6 @@
 import {recoverMatchChanges} from './recover-elo.mjs';
 import {neon} from '@neondatabase/serverless';
-export const db=()=>neon(process.env.DATABASE_URL||process.env.POSTGRES_URL);
+export const db=()=>neon(process.env.DATABASE_URL||process.env.POSTGRES_URL,{fetchOptions:{cache:"no-store"}});
 export async function init(sql){
  await sql`CREATE TABLE IF NOT EXISTS frag_players (player_id text PRIMARY KEY,nickname text NOT NULL,elo integer NOT NULL,latest_match text NOT NULL,updated_at timestamptz NOT NULL DEFAULT now())`;
  await sql`CREATE TABLE IF NOT EXISTS frag_elo_history (player_id text NOT NULL,match_id text NOT NULL,elo integer NOT NULL,observed_at timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(player_id,match_id))`;

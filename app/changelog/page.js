@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[179,"Achievement Sync Fix",[["fix","Aktuální definice bez cache, synchronizace po uložení a každých 10 sekund; při chybě se nezobrazují zastaralé podmínky."]]],
 [178,"Mobile Optimization",[["ui","Mobilní navigace, oznámení, profil, vitrína, zápasy a administrace."],["fix","Dotykové tooltipy, posuvné tabulky a dialogy v mezích obrazovky. Desktopový CSS zachován."]]],
 [177,"Live Achievement Rules",[["fix","Vitrína a profilové odznaky zobrazují aktuální podmínky z administrace, datum získání zůstává zachováno." ]]],
 [176,"Pinned Notifications Fix",[["fix","Připnutá oznámení mají přednost před novými vyznamenáními ve zvonečku i historii."]]],
