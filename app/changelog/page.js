@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[168,"Notification Layout Fix",[["fix","Opraveno nadbytečné odsazení textu v kartách pod zvonečkem, zarovnání avatarů a filtrů v jednom posuvném řádku."]]],
 [167,"Compact Notifications",[["ui","Kompaktní karty pod zvonečkem a limit 10 nejnovějších oznámení v každé kategorii."]]],
 [166,"Notification History",[["new","Samostatná historie oznámení s filtry, statistikami, vyhledáváním a stránkováním."],["ui","Sdílené horizontální karty s avatary a grafickými assety."]]],
 [165,"Notification Counter Fix",[["fix","Kategorie zobrazují celkový počet oznámení; zvoneček nadále pouze nepřečtená." ]]],
