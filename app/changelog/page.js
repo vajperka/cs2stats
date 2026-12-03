@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[171,"Achievement Showcase",[["new","Záložka Vitrína, sezónní stupně vítězů, vyznamenání z dostupných statistik a filtry." ]]],
 [170,"Prestige & Season Update",[["new","Archiv sezónních rekapitulací, nastavení vzhledu sezóny, vitrína trofejí a animované korunky."],["ui","Jemné animace vstupu na stránky."]]],
 [169,"Animated Announcements",[["ui","Unikátní neonové motivy a animace pro údržbu, důležité zprávy, novinky a sezóny v centru i historii oznámení."]]],
 [168,"Notification Layout Fix",[["fix","Opraveno nadbytečné odsazení textu v kartách pod zvonečkem, zarovnání avatarů a filtrů v jednom posuvném řádku."]]],
