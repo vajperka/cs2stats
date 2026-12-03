@@ -1,0 +1,117 @@
+/* V178: mobile-only overrides; desktop stylesheet is untouched. */
+@media (max-width: 760px) {
+  header:has(> .v67-menu), .fi-home header:has(> .v67-menu) {height:auto;min-height:64px;gap:8px;padding:8px 12px;flex-wrap:wrap;z-index:30}
+  header:has(> .v67-menu) > a {min-width:0;margin-right:auto}
+  header:has(> .v67-menu) .brand {font-size:clamp(17px,5vw,25px);gap:5px;letter-spacing:-.8px}
+  header:has(> .v67-menu) .brand svg {width:32px;height:32px}
+  header:has(> .v67-menu) > .v67-menu {margin:0;min-height:44px;padding:8px;font-size:13px}
+  header:has(> .v67-menu) > .nc141 {order:2;margin:0;flex:none;z-index:35}
+  header:has(> .v67-menu) > nav.v67-open {order:3;flex:0 0 100%;width:100%;max-height:55dvh;overflow:auto;gap:4px;padding:6px 0}
+  header:has(> .v67-menu) > nav.v67-open a {display:flex;align-items:center;min-height:44px;padding:10px;border:1px solid #ffffff15;border-radius:8px;background:#151317;font-size:14px}
+  header:has(> .v67-menu) > nav.v67-open a:after {display:none}
+  .nc141-bell {width:44px;height:44px}
+  .nc141-panel.ga167-panel {position:fixed;inset: max(8px,env(safe-area-inset-top)) 8px auto; width:auto;max-width:none;max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px - env(safe-area-inset-bottom));display:flex;flex-direction:column;z-index:10001}
+  .ga167-panel .nc141-head {flex:none;gap:8px;padding:10px;flex-wrap:wrap}
+  .ga167-panel .ga155-heading {min-width:0;flex:1}
+  .ga167-panel .ga160-mark {min-height:40px;font-size:12px;white-space:normal;max-width:45%}
+  .ga167-panel .nc141-head>button:last-child {min-width:44px;min-height:44px}
+  .ga167-panel .ga155-filters {display:flex!important;flex:none;overflow-x:auto;max-width:100%;padding:8px;scrollbar-width:thin}
+  .ga167-panel .ga155-filters button {min-height:40px;font-size:12px;padding:6px 9px;flex:0 0 auto}
+  .ga167-panel .ga155-list {min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain;flex:1 1 auto}
+  .ga167-panel footer {flex:none;flex-wrap:wrap;gap:8px;padding:10px}
+  .ga167-panel footer a {font-size:13px;padding:8px 0}
+  .ga167-panel .ah166-card {flex-wrap:wrap;padding:9px;gap:8px}
+  .ga167-panel .ah166-event {flex:1 1 100%;border:0}
+  .ga167-panel .ah166-description {flex:1 1 35%;min-width:0}
+  .ga167-panel .ah166-actions a,.ga167-panel .ah166-actions button,.ah166-actions a,.ah166-actions button {display:inline-grid;place-items:center;min-width:36px;min-height:40px;font-size:16px}
+  .ga167-panel .ah166-actions {gap:0;max-width:none}
+  .ga167-panel .ah166-actions time {font-size:11px}
+  .profile,.league,.v67-page,.ah166-shell,.cl-page {min-width:0;max-width:100%;padding-left:10px;padding-right:10px}
+  .profilehero,.profileIdentity117,.identity173,.dashboard,.primary,.middle,.analytics19,.labgrid,.showcase171,.showcase171>main,.showcase171>aside,.leagueextra24,.extra24,.ah166-layout,.ah166-feed,.a143-main {min-width:0;max-width:100%}
+  .profilehero h1,.ah166-description,.a143-list,.showcase171-grid article {overflow-wrap:anywhere}
+  .profilehero .profileIdentity117 {flex:1 1 180px}
+  .tabs,.ranklist,.scroll,.leaguetable,.a143-side nav {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+  .tabs {justify-content:flex-start;gap:6px}
+  .tabs button {flex:none;min-height:44px;white-space:nowrap}
+  .tabs small {flex:none}
+  .dashboard,.middle,.analytics19 .labgrid,.extra24,.leagueextra24 {grid-template-columns:minmax(0,1fr)}
+  .metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metrics article {gap:6px;padding:10px;overflow-wrap:anywhere}
+  .metrics b {font-size:clamp(17px,5vw,24px)}
+  .badge173-icon,.badge173-more,.trophy147-button {min-width:44px;min-height:44px}
+  .badge173-tooltip,.trophy147-tip {max-width:calc(100vw - 16px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}
+  .badge173-tooltip {grid-template-columns:56px minmax(0,1fr);padding:12px;pointer-events:auto}
+  .badge173-tooltip>svg {width:56px;height:56px}
+  .showcase171-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .showcase171-shelf {gap:6px}
+  .showcase171 nav {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .showcase171 nav button {min-height:44px;white-space:normal}
+  .showcase171-grid article[data-tip]:hover:after,.showcase171-grid article[data-tip]:focus-visible:after {max-width:calc(100% - 8px)}
+  .next172 {padding:12px;gap:10px}
+  .next172>div {width:100%;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .next172 span {padding:6px 2px}
+  .next172 b {font-size:20px}
+  .search85 {min-width:0;max-width:100%}
+  .search85 .search {gap:6px;padding:7px}
+  .search85 .search input {font-size:16px!important;min-width:0}
+  .search85 .search button {min-height:44px;white-space:normal;flex:none;max-width:42%;padding:8px;font-size:13px}
+  .suggest85 {width:100%;max-height:40dvh;overflow:auto;z-index:25}
+  .suggest85 button {min-height:48px;min-width:0}
+  .suggest85 button>span {min-width:0;overflow-wrap:anywhere}
+  .modal.matchOverlay {padding:8px;align-items:center;justify-content:center;z-index:1000}
+  .modal.matchOverlay .matchDetail {width:100%;max-width:100%;max-height:calc(100dvh - 16px - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;min-width:0}
+  .matchDetail .matchToolbar {position:sticky;top:0;z-index:8;background:#141216;padding:8px;gap:6px;font-size:11px}
+  .matchToolbar button {min-width:44px;min-height:44px;flex:none}
+  .matchDetail.matchV108 .matchTeamsTimeline {grid-template-columns:minmax(0,1fr);gap:10px;padding:8px}
+  .matchDetail.matchV108 .matchTeamsTimeline>.scoreTeam,.matchDetail.matchV108 .matchTeamsTimeline>.teamPerformance110 {grid-column:1;grid-row:auto;min-width:0}
+  .matchDetail .scoreTeam .scroll {overflow-x:auto;max-width:100%}
+  .matchDetail .scoreTeam table {min-width:680px}
+  .matchDetail.matchV108 .matchScore {grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr);gap:4px}
+  .matchDetail.matchV108 .matchMap .map-art {width:100%;height:auto;aspect-ratio:16/9}
+  .matchDetail .matchScore strong {font-size:36px}
+  .matchDetail .matchFooter {flex-direction:column;align-items:stretch;padding:10px}
+  .matchDetail .matchPersonal {grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .matchDetail .matchLink {white-space:normal}
+  .admin174 .a143-main {padding:12px}
+  .admin174 .a143-side {padding:10px}
+  .admin174 .a143-back {display:block;margin:10px 0 0;padding:10px;min-height:44px}
+  .admin174 .a143-side nav button {min-height:44px}
+  .admin174 .a143-card,.admin174 .prestige170,.admin174 .a143-metrics article {min-width:0;padding:12px;overflow-wrap:anywhere}
+  .admin174 .a143-grid,.admin174 .a143-chartgrid,.ga154-dates {grid-template-columns:minmax(0,1fr)}
+  .admin174 form,.admin174 .a143-list,.admin174 .a143-top {flex-wrap:wrap;min-width:0;gap:8px}
+  .admin174 form>label,.admin174 form>input:not([type=checkbox]),.admin174 form>select,.admin174 form>textarea {min-width:0;max-width:100%;flex:1 1 100%}
+  .admin174 form label:not(:has(input[type=checkbox])) {display:grid;gap:6px}
+  .admin174 form label input:not([type=checkbox]),.admin174 form label select,.admin174 form label textarea {width:100%;min-width:0}
+  input:not([type=checkbox]):not([type=radio]),select,textarea {font-size:16px!important;max-width:100%}
+  .admin174 button,.admin174-dialog button {min-height:44px;white-space:normal}
+  .admin174-dialog {width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:18px;overflow:auto;margin:auto}
+  .admin174-dialog footer {flex-wrap:wrap}
+  .admin174-dialog footer button {flex:1 1 120px}
+  .admin174-toast {left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:none;overflow-wrap:anywhere}
+  .admin174-toast button {min-width:44px;min-height:44px}
+  .ah166-head,.ah166-layout aside,.ah166-feed {min-width:0;max-width:100%}
+  .ah166-layout aside nav {max-width:100%;overflow-x:auto;flex-wrap:nowrap}
+  .ah166-layout aside nav button {flex:none;min-height:44px}
+  .ah166-card .ah166-event {min-width:0}
+  .ah166-card .ah166-description>div {min-width:0;overflow-wrap:anywhere}
+  .v67-tools {bottom:calc(8px + env(safe-area-inset-bottom))}
+}
+@media (max-width: 420px) {
+  .fi-features,.admin174 .a143-metrics {grid-template-columns:minmax(0,1fr)}
+  .showcase171 nav {grid-template-columns:minmax(0,1fr)}
+  .ga167-panel .ah166-actions {flex-wrap:wrap;max-width:84px;justify-content:flex-end}
+  .ga167-panel .ah166-actions time {flex-basis:100%;text-align:right}
+  .ga167-panel .ah166-ranks {flex:none}
+  .leaguepodium {gap:4px}
+  .leaguepod {min-width:0;overflow-wrap:anywhere}
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) {
+  .nc141-panel,.badge173-tooltip,.admin174-dialog,.admin174-toast {animation:none!important;transition:none!important}
+}
+@media (max-width:760px) {
+  /* Backdrop-filter on a header otherwise creates a containing block for fixed popups. */
+  header:has(> .v67-menu) {backdrop-filter:none;-webkit-backdrop-filter:none}
+  header:has(> .v67-menu) .ga167-panel .ga155-filters {display:flex!important;flex-direction:row;flex-wrap:nowrap}
+  .ah166-layout aside nav {display:flex}
+  .admin174 .a143-list b {white-space:normal}
+}

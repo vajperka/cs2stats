@@ -5,3 +5,7 @@ export function values(p,h,stats){const rows=(h?.items||[]).map(x=>x.stats||{});
 
 export function mergeDefinitions(overrides=[]){const map=new Map(builtin.map(a=>[a.id,a]));for(const a of overrides)map.set(a.id,a);return [...map.values()]}
 export function qualifies(a,v){return a.enabled!==false && Number.isFinite(v[a.metric]) && v[a.metric]>=a.threshold}
+
+// Current presentation rules are independent of the historical earning snapshot.
+export function currentAwardDefinition(earned, definitions){return definitions.get(earned.award_id)||earned.definition}
+export function currentEarnedAwards(earned, definitions){const map=new Map(definitions.map(d=>[d.id,d]));return earned.map(a=>({...a,definition:currentAwardDefinition(a,map)}))}

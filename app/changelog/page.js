@@ -1,6 +1,8 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[178,"Mobile Optimization",[["ui","Mobilní navigace, oznámení, profil, vitrína, zápasy a administrace."],["fix","Dotykové tooltipy, posuvné tabulky a dialogy v mezích obrazovky. Desktopový CSS zachován."]]],
+[177,"Live Achievement Rules",[["fix","Vitrína a profilové odznaky zobrazují aktuální podmínky z administrace, datum získání zůstává zachováno." ]]],
 [176,"Pinned Notifications Fix",[["fix","Připnutá oznámení mají přednost před novými vyznamenáními ve zvonečku i historii."]]],
 [175,"Achievement Management",[["new","Úprava výchozích i vlastních vyznamenání v administraci, včetně hranic a aktivace."],["fix","Vitrína respektuje uložené definice a zachovává již získané odznaky."]]],
 [174,"Admin Overhaul",[["new","Samostatná kategorie vyznamenání v oznámeních včetně historie."],["ui","Redesign administrace, animace, potvrzovací dialogy a stavové toast zprávy."]]],
