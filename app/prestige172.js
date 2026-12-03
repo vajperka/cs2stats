@@ -1,0 +1,4 @@
+'use client';
+import {useEffect,useState} from 'react';
+export function AvatarPrestige({id,children}){const [pos,P]=useState(0);useEffect(()=>{let active=true;P(0);if(id)fetch('/api/trophies?id='+encodeURIComponent(id)).then(r=>r.json()).then(x=>{if(active)P(Number(x.podiums?.sort((a,b)=>Date.parse(b.ended_at)-Date.parse(a.ended_at))[0]?.position)||0)}).catch(()=>{});return()=>{active=false}},[id]);return <div className={'avatar172 p'+pos}>{children}</div>}
+export function NextSeason({upcoming,now}){const s=upcoming?.find(x=>Date.parse(x.starts_at)>now);if(!s)return null;const n=Math.max(0,Math.floor((Date.parse(s.starts_at)-now)/1000));return <section className="next172"><small>FRIENDS LEAGUE · DALŠÍ SEZÓNA</small><strong>{s.name||s.id}</strong><div>{[[Math.floor(n/86400),'DNÍ'],[Math.floor(n/3600)%24,'HOD'],[Math.floor(n/60)%60,'MIN'],[n%60,'SEK']].map(([v,k])=><span key={k}><b>{String(v).padStart(2,'0')}</b><small>{k}</small></span>)}</div></section>}

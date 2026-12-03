@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {builtin,validAward,values} from '../app/lib/awards.mjs';
+test('award definitions validate',()=>{assert.ok(builtin.every(validAward));assert.equal(validAward({...builtin[0],threshold:-1}),false);assert.equal(validAward({...builtin[0],metric:'invalid'}),false)});
+test('award metrics use actual available history',()=>{const v=values({games:{cs2:{faceit_elo:1400,skill_level:7}}},{items:[{stats:{Result:'1',Kills:'40',Headshots:'15'}},{stats:{Result:'1',Kills:'12'}},{stats:{Result:'0'}}]},{lifetime:{Matches:'100','Average K/D Ratio':'1.5'}});assert.equal(v.streak,2);assert.equal(v.kills,40);assert.equal(v.headshots,15);assert.equal(v.matches,100);assert.equal(v.kd,1.5)});
