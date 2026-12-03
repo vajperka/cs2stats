@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[182,"Admin Layout Fix",[["fix","Opravené hlavičky správy sezón a vyznamenání, samostatné rozložení formuláře vzhledu sezóny a responzivní formuláře."]]],
 [181,"Neutral ELO Badge",[["ui","Nulová změna ELO v sezónním žebříčku má bílé pozadí a tmavý text; chybějící údaje zůstávají bez zvýraznění."]]],
 [180,"Admin Design Update",[["ui","Nový vzhled správy sezón a vyznamenání, přehledné karty, formuláře, stavy a animace. Veřejná část beze změny."]]],
 [179,"Achievement Sync Fix",[["fix","Aktuální definice bez cache, synchronizace po uložení a každých 10 sekund; při chybě se nezobrazují zastaralé podmínky."]]],

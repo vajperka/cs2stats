@@ -28,3 +28,25 @@
 @keyframes admin180-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle){padding:14px}.admin180 .admin180-block{padding:12px}.admin180 .admin180-editor form{grid-template-columns:1fr}.admin180 .admin180-season form{display:grid;grid-template-columns:1fr}.admin180 .admin180-preview{overflow-wrap:anywhere}.admin180 .admin180-heading h2{font-size:22px}}
 @media(prefers-reduced-motion:reduce){.admin180 :is(.admin180-season,.admin180-awards,.admin180-seasonstyle),.admin180 .admin180-award,.admin180 .admin180-block button{animation:none;transition:none}}
+
+/* V182: isolate admin panel headings from global site header and form flex rules. */
+.admin180 .admin180-heading{display:grid;grid-template-columns:minmax(0,1fr);justify-content:start;align-items:start;gap:6px;height:auto;min-height:0;width:100%;box-sizing:border-box;background:transparent;z-index:auto;text-align:left;flex:none}
+.admin180 .admin180-heading > :is(small,h2,p){display:block;min-width:0;width:auto;margin:0;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.admin180 .admin180-heading h2{border:0;padding:0;line-height:1.25}
+.admin180 .admin180-heading p{margin:0;color:#aaa5b0}
+.admin180 form.admin180-seasonstyle{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:12px;margin:0;width:100%;box-sizing:border-box}
+.admin180 form.admin180-seasonstyle > label{min-width:0;width:100%;margin:0;box-sizing:border-box}
+.admin180 form.admin180-seasonstyle > button{width:100%;min-height:42px}
+.admin180 form.admin180-seasonstyle > p:empty{display:none}
+.admin180 .admin180-season form{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px}
+.admin180 .admin180-season form.a143-seasonform{grid-template-columns:repeat(3,minmax(0,1fr))}
+.admin180 .admin180-season form.a143-seasonform > button{grid-column:1/-1}
+.admin180 .admin180-season form > label,.admin180 .admin180-editor form > label{min-width:0;margin:0}
+.admin180 .admin180-rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.admin180 .admin180-rules > :is(h3,p){grid-column:1/-1;margin:0}
+.admin180 .admin180-rules > label{margin:0;min-width:0}
+.admin180 .admin180-rules > button{justify-self:start}
+.admin180 .admin180-preview > select{margin-bottom:14px}
+.admin180 .admin180-library{padding:0;border:0;background:none;box-shadow:none}
+@media(max-width:1250px){.admin180.admin180-season .a143-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.admin180 .admin180-season form,.admin180 .admin180-season form.a143-seasonform,.admin180 .admin180-rules{grid-template-columns:minmax(0,1fr)}.admin180 .admin180-heading{gap:6px}.admin180 .admin180-season form > button{width:100%}}
