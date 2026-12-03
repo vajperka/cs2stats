@@ -626,3 +626,26 @@ html{scrollbar-color:#71323b #101014;scrollbar-width:thin}header{background:rgba
 .ga167-panel .ah166-actions{margin-left:auto;max-width:none;flex-wrap:nowrap;white-space:nowrap}
 .ga167-panel .ah166-actions a,.ga167-panel .ah166-actions button{padding:1px 2px}
 @media(max-width:480px){.ga167-panel .ah166-card{flex-wrap:wrap;gap:5px}.ga167-panel .ah166-event{flex:1 1 100%;border:0}.ga167-panel .ah166-description{flex:1 1 35%}.ga167-panel .ga155-filters button{flex:0 0 auto}}
+
+/* V169 – animated editorial announcements, shared by history and bell. */
+.ah169-special[data-kind=maintenance]{--event:#24baff;--art:url('/announcements/maintenance.svg')}
+.ah169-special[data-kind=important]{--event:#ff4355;--art:url('/announcements/important.svg')}
+.ah169-special[data-kind=news]{--event:#20edaa;--art:url('/announcements/event.svg')}
+.ah169-special[data-kind=season]{--event:#c05cff;--art:url('/announcements/season.svg')}
+.ah166-card.ah169-special{border-color:color-mix(in srgb,var(--event) 75%,#151519);background:linear-gradient(105deg,color-mix(in srgb,var(--event) 19%,#08090d),#090a0e 45%,color-mix(in srgb,var(--event) 12%,#090a0e) 85%,#090a0e);box-shadow:inset 0 0 12px color-mix(in srgb,var(--event) 16%,transparent),0 0 7px color-mix(in srgb,var(--event) 12%,transparent)}
+.ah169-special.unread{box-shadow:inset 3px 0 var(--event),inset 0 0 12px color-mix(in srgb,var(--event) 18%,transparent)}
+.ah169-special .ah166-art,.ga167-panel .ah169-special .ah166-art{background:repeating-linear-gradient(135deg,transparent 0 20px,color-mix(in srgb,var(--event) 25%,transparent) 21px 22px,transparent 23px 40px),radial-gradient(ellipse at 82% 100%,var(--event),transparent 50%);mask-image:linear-gradient(90deg,transparent 35%,#000 85%);opacity:.28}
+.ah169-special::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(115deg,transparent 30%,color-mix(in srgb,var(--event) 22%,transparent) 49%,transparent 65%);transform:translateX(-110%);animation:ah169-sweep 7s ease-in-out infinite}
+.ah169-special::after{content:'';position:absolute;left:0;top:0;width:38%;height:1px;background:linear-gradient(90deg,transparent,var(--event),transparent);box-shadow:0 0 9px var(--event);pointer-events:none;animation:ah169-edge 5s ease-in-out infinite alternate}
+.ah169-special .ah166-symbol svg{display:block;width:28px;height:28px;filter:drop-shadow(0 0 5px var(--event))}
+.ah169-special .ah166-event strong{color:#fff}.ah169-special .ah166-event small{font-weight:750}.ah169-special .ah166-description p{color:#e4e4e8}
+.ah169-emblem{position:absolute;right:9%;top:50%;width:64px;height:64px;transform:translateY(-50%);color:var(--event);opacity:.32;z-index:-1;pointer-events:none}.ah169-emblem svg{width:100%;height:100%;filter:drop-shadow(0 0 6px currentColor)}
+.ah169-special[data-kind=season] .ah169-emblem,.ah169-special[data-kind=season] .ah166-symbol{color:#ffce55}.ah169-special[data-kind=season] .ah169-emblem svg{animation:ah169-glow 3s ease-in-out infinite alternate}
+.ah169-special[data-kind=maintenance] .ah169-emblem svg{animation:ah169-tilt 5s ease-in-out infinite}.ah169-special[data-kind=important] .ah166-symbol svg{animation:ah169-glow 2s ease-in-out infinite alternate}.ah169-special[data-kind=news] .ah169-emblem svg{animation:ah169-lift 4s ease-in-out infinite}
+.ga167-panel .ah169-special .ah166-symbol svg{width:21px;height:21px}.ga167-panel .ah169-emblem{width:43px;height:43px;right:11%;opacity:.25}.ga167-panel .ah169-special .ah166-description>div{padding-right:25px}
+@keyframes ah169-sweep{0%,55%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+@keyframes ah169-edge{from{transform:translateX(0);opacity:.45}to{transform:translateX(160%);opacity:1}}
+@keyframes ah169-glow{from{filter:drop-shadow(0 0 2px currentColor)}to{filter:drop-shadow(0 0 9px currentColor)}}
+@keyframes ah169-tilt{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes ah169-lift{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.ah169-special::before,.ah169-special::after,.ah169-special .ah169-emblem svg,.ah169-special .ah166-symbol svg{animation:none!important}}
