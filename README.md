@@ -185,3 +185,6 @@ Removed match reaction UI, styles and API. Existing database records are left un
 
 ## V190 – Profile Dashboard Layout
 - Three-column desktop overview; five-match preview with full-history navigation. Existing data and card components retained.
+
+## V191 – Profile Layout Refinement
+Independent overview columns, larger ELO chart, readable match preview; existing cards and data retained.

@@ -1,30 +1,23 @@
-/* V190: overview only; existing card visuals and data remain intact. */
+/* V191: independent column flow, no forced shared row heights. */
+.overview190.dashboard{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+.overview190 .overview-columns191{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:16px;align-items:start}
+.overview190 .overview-main191,.overview190 .overview-side191{display:flex;flex-direction:column;gap:16px;min-width:0}
+.overview190 .overview-main191>*,.overview190 .overview-side191>*,.overview190 .extra24{margin:0;min-width:0}
+.overview190 .extra24{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.overview190 .overview-main191 .elo-interactive svg{aspect-ratio:700/190;max-height:300px}
+.overview190 .overview-side191 .dna43-body{grid-template-columns:minmax(0,1fr);gap:8px}
+.overview190 .overview-side191 .dna43-chart{max-height:200px}
+.overview190 .overview-side191 .dna43-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.overview190 .overview-side191 .recent42-stats{grid-template-columns:1fr}
+.overview190 .overview62-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .overview190 .all190{border:1px solid #85303c;background:#30171d;color:#ff9ba7;border-radius:8px;padding:8px 12px;cursor:pointer;white-space:nowrap;font:inherit;font-size:12px}
 .overview190 .all190:hover{background:#50202b;color:white}
 .overview190 .all190:focus-visible{outline:2px solid #ff5367;outline-offset:3px}
-@media(min-width:1200px){
-.overview190.dashboard{display:grid;grid-template-columns:minmax(245px,1fr) minmax(0,1.85fr) minmax(245px,1fr);grid-template-areas:'metrics metrics metrics' 'dna elo summary' 'maps history form' 'rank rank rank';gap:14px;align-items:start}
-.overview190>.primary,.overview190>.primary>.middle,.overview190>.primary>.extra24{display:contents}
-.overview190>.primary>.metrics{grid-area:metrics;margin:0;min-width:0}
-.overview190 .dna43{grid-area:dna;min-width:0;margin:0}
-.overview190 .elo-panel90{grid-area:elo;min-width:0;margin:0}
-.overview190 .match-overview62{grid-area:summary;min-width:0;margin:0}
-.overview190 .recent42{grid-area:form;min-width:0;margin:0}
-.overview190>.primary>.rank190{grid-area:rank;min-width:0}
-.overview190>.primary>.match-history{grid-area:history;min-width:0;margin:0}
-.overview190>aside{grid-area:maps;min-width:0;margin:0}
-.overview190 .dna43-body{display:flex;flex-direction:column;align-items:stretch}
-.overview190 .dna43-chart{width:100%;max-height:230px;margin:auto}
-.overview190 .dna43-metrics{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .overview190 .history-heading{flex-wrap:wrap;gap:8px}
 .overview190 .match-history .scroll{overflow-x:auto;max-width:100%}
-.overview190 .match-history table{min-width:0;width:100%}
-/* Compact preview only. Full history retains every column. */
-.overview190 .match-history :is(th,td):is(:nth-child(1),:nth-child(5),:nth-child(7),:nth-child(9),:nth-child(10),:nth-child(11),:nth-child(12)){display:none}
-.overview190 .match-history :is(th,td){padding:9px 5px;font-size:12px;white-space:nowrap}
-.overview190 .match-history .mapcell{white-space:normal}
+.overview190 .match-history table{width:100%;min-width:0}
+.overview190 .match-history :is(th,td):is(:nth-child(5),:nth-child(7),:nth-child(9),:nth-child(10),:nth-child(11),:nth-child(12)){display:none}
+.overview190 .match-history :is(th,td){padding:12px 7px;font-size:12px;white-space:nowrap}
 .overview190 .match-history .best78badge{display:none}
-.overview190 .records78{margin-bottom:10px}
-.overview190 .recent42-stats{display:grid;grid-template-columns:1fr;gap:8px}
-.overview190 .overview62-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+@media(max-width:1100px){.overview190 .overview-columns191{grid-template-columns:minmax(0,1fr)}.overview190 .overview-side191 .extra24{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.overview190 .overview-side191 .extra24{grid-template-columns:minmax(0,1fr)}.overview190 .match-history table{min-width:520px}.overview190 .overview62-grid{grid-template-columns:1fr}}
