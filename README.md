@@ -173,3 +173,6 @@ Profil zobrazuje nejvýše pět skutečně uložených ocenění a archivovanýc
 
 ## V184 – Season Countdown Placement
 Odpočet další sezóny je přímo pod souhrnnými statistikami Friends League, před pódiem a žebříčkem.
+
+### V186 – Season Legacy (initial implementation)
+Season MVP uses normalized archived match statistics, configurable weights and minimum matches. Season awards are finalized when a finished season is requested; archive coverage may be incomplete. Admin can assign titles and issue/revoke hashed private customization links for theme and frame. Audit log currently covers new admin actions only. No live database or production build verification.
