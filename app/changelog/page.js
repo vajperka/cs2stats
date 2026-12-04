@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[192,"Season MVP Statistics",[["new","Celkové sezónní K/D/A, K/D a HS Rate v kartách ocenění."]]],
 [191,"Profile Layout Refinement",[["ui","Nezávislé sloupce přehledu, větší ELO graf, čitelnější historie a responzivní rozložení."]]],
 [190,"Profile Dashboard Layout",[["ui","Nové rozložení přehledu: statistiky nahoře, DNA a mapy vlevo, ELO a zápasy uprostřed, forma a souhrn vpravo."],["ui","Pět posledních zápasů s odkazem na kompletní historii."]]],
 [189,"Match Reactions Removal",[["fix","Odstraněny emoji reakce ze zápasů včetně API."]]],
