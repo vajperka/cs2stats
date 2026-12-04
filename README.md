@@ -176,3 +176,6 @@ Odpočet další sezóny je přímo pod souhrnnými statistikami Friends League,
 
 ### V186 – Season Legacy (initial implementation)
 Season MVP uses normalized archived match statistics, configurable weights and minimum matches. Season awards are finalized when a finished season is requested; archive coverage may be incomplete. Admin can assign titles and issue/revoke hashed private customization links for theme and frame. Audit log currently covers new admin actions only. No live database or production build verification.
+
+### V188 – Identity & Competition
+- New animated banners, nickname signatures, entrance effects, podium season collection accents, Best Duo (minimum five games, highest winrate), match reactions with private profile token, compact admin navigation. No ELO Race. Season collections use archived podium records; shared ELO is not calculated. Reactions are one per player per match.
