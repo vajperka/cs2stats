@@ -1,6 +1,8 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[189,"Match Reactions Removal",[["fix","Odstraněny emoji reakce ze zápasů včetně API."]]],
+[188,"Identity & Competition",[["new","Profilové efekty, podpisy, Best Duo, sezónní kolekce a vstupní animace."],["ui","Kompaktní menu administrace."]]],
 [187,"Profile Cosmetics",[["new","Živý náhled, animované rámečky a bannery, sezónní kosmetické odměny."]]],
 [186,"Season Legacy",[["new","Sezónní ocenění, tituly a personalizace."]]],
 [185,"Premium Player Preview",[["ui","Nový profilový tooltip s FACEIT levelem, uloženými statistikami a odkazem na profil."]]],

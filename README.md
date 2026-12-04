@@ -179,3 +179,6 @@ Season MVP uses normalized archived match statistics, configurable weights and m
 
 ### V188 – Identity & Competition
 - New animated banners, nickname signatures, entrance effects, podium season collection accents, Best Duo (minimum five games, highest winrate), match reactions with private profile token, compact admin navigation. No ELO Race. Season collections use archived podium records; shared ELO is not calculated. Reactions are one per player per match.
+
+### V189 – Match Reactions Removal
+Removed match reaction UI, styles and API. Existing database records are left untouched. Other features unchanged.
