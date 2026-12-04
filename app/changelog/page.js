@@ -1,6 +1,7 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[190,"Profile Dashboard Layout",[["ui","Nové rozložení přehledu: statistiky nahoře, DNA a mapy vlevo, ELO a zápasy uprostřed, forma a souhrn vpravo."],["ui","Pět posledních zápasů s odkazem na kompletní historii."]]],
 [189,"Match Reactions Removal",[["fix","Odstraněny emoji reakce ze zápasů včetně API."]]],
 [188,"Identity & Competition",[["new","Profilové efekty, podpisy, Best Duo, sezónní kolekce a vstupní animace."],["ui","Kompaktní menu administrace."]]],
 [187,"Profile Cosmetics",[["new","Živý náhled, animované rámečky a bannery, sezónní kosmetické odměny."]]],

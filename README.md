@@ -182,3 +182,6 @@ Season MVP uses normalized archived match statistics, configurable weights and m
 
 ### V189 – Match Reactions Removal
 Removed match reaction UI, styles and API. Existing database records are left untouched. Other features unchanged.
+
+## V190 – Profile Dashboard Layout
+- Three-column desktop overview; five-match preview with full-history navigation. Existing data and card components retained.
