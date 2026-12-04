@@ -1,6 +1,8 @@
 import {Header} from '../ui';
 export const metadata={title:'Changelog | FRAG//INDEX',description:'Historie aktualizací FRAG//INDEX'};
 const releases=[
+[187,"Profile Cosmetics",[["new","Živý náhled, animované rámečky a bannery, sezónní kosmetické odměny."]]],
+[186,"Season Legacy",[["new","Sezónní ocenění, tituly a personalizace."]]],
 [185,"Premium Player Preview",[["ui","Nový profilový tooltip s FACEIT levelem, uloženými statistikami a odkazem na profil."]]],
 [184,"Season Countdown Placement",[["ui","Odpočet další sezóny přesunut přímo pod souhrnné statistiky Friends League."]]],
 [183,"Scheduled Season Editor",[["new","Úprava názvu, začátku a konce naplánovaných sezón s potvrzením a kontrolou překryvů."]]],
