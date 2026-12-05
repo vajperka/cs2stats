@@ -191,3 +191,6 @@ Independent overview columns, larger ELO chart, readable match preview; existing
 
 ## V193 – Visual Experience Update
 Rank aura, podium effects, five animated banners in Profile Studio and subtle microanimations. No layout or database schema changes.
+
+## V194 – Animated Navigation
+Globální navigace: šikmé záložky, SVG ikony, aktivní stav, neonová linka, hover efekty a mobilní menu.
