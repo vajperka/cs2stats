@@ -188,3 +188,6 @@ Removed match reaction UI, styles and API. Existing database records are left un
 
 ## V191 – Profile Layout Refinement
 Independent overview columns, larger ELO chart, readable match preview; existing cards and data retained.
+
+## V193 – Visual Experience Update
+Rank aura, podium effects, five animated banners in Profile Studio and subtle microanimations. No layout or database schema changes.

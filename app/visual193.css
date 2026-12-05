@@ -1,0 +1,26 @@
+/* V193: visual-only enhancements, no layout changes. */
+.profilehero .rankfx-large,.rankcurrent .rankfx-large{isolation:isolate;position:relative}
+.profilehero .rankfx-large::before,.rankcurrent .rankfx-large::before{content:'';position:absolute;inset:-9%;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,color-mix(in srgb,var(--rank-color) 45%,transparent),transparent 70%);animation:aura193 3s ease-in-out infinite}
+.rankfx-large.rank-motion-10::before,.rankfx-large.rank-motion-challenger::before{background:conic-gradient(from 0deg,transparent,var(--rank-color),transparent 30%,transparent 55%,var(--rank-color),transparent 85%);mask-image:radial-gradient(circle,transparent 35%,#000 55%,transparent 73%);animation:orbit193 5s linear infinite}
+@keyframes aura193{0%,100%{opacity:.45;transform:scale(.92)}50%{opacity:.95;transform:scale(1.13)}}
+@keyframes orbit193{to{transform:rotate(360deg)}}
+.leaguepod[data-occupied=true]{isolation:isolate;overflow:hidden;animation:podEnter193 .5s ease-out both;transition:box-shadow .25s,border-color .25s}
+.leaguepod[data-occupied=true]::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(115deg,transparent 25%,color-mix(in srgb,var(--metal) 22%,transparent) 48%,transparent 70%);transform:translateX(-110%);animation:podShine193 7s ease-in-out infinite}
+.leaguepod.place2::before{animation-delay:1s}.leaguepod.place3::before{animation-delay:2s}
+.leaguepod[data-occupied=true] .leaguecrown{animation:podCrown193 3s ease-in-out infinite!important}
+.leaguepod[data-occupied=true]:hover{box-shadow:0 0 22px color-mix(in srgb,var(--metal) 25%,transparent)}
+@keyframes podEnter193{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes podShine193{0%,45%{transform:translateX(-110%)}75%,100%{transform:translateX(110%)}}
+@keyframes podCrown193{0%,100%{filter:drop-shadow(0 0 2px var(--metal))}50%{filter:drop-shadow(0 0 9px var(--metal))}}
+[data-legacy-banner=crimson193]{--banner-color:#f43c50;--fx193:repeating-linear-gradient(128deg,transparent 0 54px,#ff435955 55px 57px,transparent 59px 110px)}
+[data-legacy-banner=diamond193]{--banner-color:#a1a8b5;--fx193:repeating-linear-gradient(135deg,#ffffff08 0 1px,transparent 2px 12px)}
+[data-legacy-banner=emperor193]{--banner-color:#e8b94f;--fx193:radial-gradient(circle,#ffd67a99 1px,transparent 2px)}
+[data-legacy-banner=cyber193]{--banner-color:#9464f5;--fx193:repeating-linear-gradient(0deg,transparent 0 13px,#956aff33 14px 15px,transparent 16px 27px)}
+[data-legacy-banner=frozen193]{--banner-color:#75caff;--fx193:repeating-linear-gradient(115deg,transparent 0 38px,#9ddfff44 39px 40px,transparent 42px 75px)}
+.profilehero[data-legacy-banner$="193"],.cosmetic-live[data-legacy-banner$="193"],.cosmetic-sample[data-legacy-banner$="193"]{background-image:linear-gradient(100deg,#101015 12%,#10101555 70%),var(--fx193),radial-gradient(ellipse at 75% 30%,var(--banner-color),#111116 70%)!important;background-size:100% 100%,180px 100px,160% 100%!important;animation:background193 12s linear infinite alternate!important}
+@keyframes background193{from{background-position:0 0,0 0,0 0}to{background-position:0 0,180px 100px,100% 0}}
+.metric-card,.legacy-grid article,.profileAction115,.tabs button,.cosmetic-option{transition:border-color .2s,box-shadow .2s,background-color .2s}
+@media(hover:hover){.metric-card:hover,.legacy-grid article:hover,.cosmetic-option:hover{border-color:#e44b6066;box-shadow:0 0 16px #e44b6015}}
+.rankprogress39-bar i{transform-origin:left;animation:progress193 .65s cubic-bezier(.2,.7,.2,1) both;transition:width .5s ease}
+@keyframes progress193{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.profilehero .rankfx-large::before,.rankcurrent .rankfx-large::before,.leaguepod[data-occupied=true],.leaguepod[data-occupied=true]::before,.leaguepod[data-occupied=true] .leaguecrown,[data-legacy-banner$="193"],.rankprogress39-bar i{animation:none!important;transition:none!important}.metric-card,.legacy-grid article,.profileAction115,.tabs button,.cosmetic-option{transition:none!important}}
